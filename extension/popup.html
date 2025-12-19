@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake News Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Fake News Detector</h1>
+        <p class="subtitle">Analyze news with AI precision</p>
+        
+        <textarea id="newsInput" placeholder="Paste news text or URL here..."></textarea>
+        
+        <div class="actions">
+            <button id="analyzeBtn" class="primary-btn">Analyze Text</button>
+            <button id="currentTabBtn" class="secondary-btn">Check Current Page</button>
+        </div>
+
+        <div id="result" class="result-container hidden">
+            <div class="result-header">Prediction</div>
+            <div id="predictionText" class="prediction-value">---</div>
+            <div class="confidence-container">
+                <span>Confidence:</span>
+                <div class="progress-bar">
+                    <div id="confidenceFill" class="progress-fill" style="width: 0%"></div>
+                </div>
+                <span id="confidenceText">0%</span>
+            </div>
+        </div>
+
+        <div id="loader" class="loader hidden">
+            <div class="spinner"></div>
+            <span>Analyzing...</span>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
